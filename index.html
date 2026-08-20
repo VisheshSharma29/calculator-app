@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Calculator — Vishesh Sharma</title>
+<meta name="description" content="A simple, keyboard-friendly calculator built with vanilla HTML, CSS, and JavaScript." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="page">
+    <a class="backlink" href="https://visheshsharma29.github.io/Portfolio-Website-Vishesh/">← Back to portfolio</a>
+
+    <main class="calc" role="region" aria-label="Calculator">
+      <p class="calc__eyebrow">// calculator</p>
+
+      <div class="calc__screen">
+        <div class="calc__expression" id="expression">&nbsp;</div>
+        <div class="calc__result" id="result">0</div>
+      </div>
+
+      <div class="calc__pad">
+        <button class="key key--fn" data-action="clear">AC</button>
+        <button class="key key--fn" data-action="backspace">⌫</button>
+        <button class="key key--fn" data-action="percent">%</button>
+        <button class="key key--op" data-op="÷">÷</button>
+
+        <button class="key" data-num="7">7</button>
+        <button class="key" data-num="8">8</button>
+        <button class="key" data-num="9">9</button>
+        <button class="key key--op" data-op="×">×</button>
+
+        <button class="key" data-num="4">4</button>
+        <button class="key" data-num="5">5</button>
+        <button class="key" data-num="6">6</button>
+        <button class="key key--op" data-op="−">−</button>
+
+        <button class="key" data-num="1">1</button>
+        <button class="key" data-num="2">2</button>
+        <button class="key" data-num="3">3</button>
+        <button class="key key--op" data-op="+">+</button>
+
+        <button class="key key--wide" data-num="0">0</button>
+        <button class="key" data-action="decimal">.</button>
+        <button class="key key--equals" data-action="equals">=</button>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <p>Built by Vishesh Sharma · HTML, CSS &amp; JavaScript · <a href="https://github.com/VisheshSharma29" target="_blank" rel="noopener">View source ↗</a></p>
+    </footer>
+  </div>
+
+<script src="script.js"></script>
+</body>
+</html>
